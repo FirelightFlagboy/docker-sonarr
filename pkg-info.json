@@ -1,6 +1,6 @@
 {
   "name": "Sonarr",
-  "latest_version": "5.0.0.3041",
+  "latest_version": "5.0.0.3250",
   "versions": {
     "4.0.0.688": {
       "amd64": {
@@ -324,6 +324,18 @@
         "filename": "Sonarr.develop.5.0.0.3041.linux-musl-arm64.tar.gz",
         "download_url": "https://github.com/Sonarr/Sonarr/releases/download/v5.0.0.3041/Sonarr.develop.5.0.0.3041.linux-musl-arm64.tar.gz",
         "digest": "sha256:04ee911be5bcc6cc4538d8e063fbcaa8789509a41301e59365d5b36436ff1e73"
+      }
+    },
+    "5.0.0.3250": {
+      "amd64": {
+        "filename": "Sonarr.develop.5.0.0.3250.linux-musl-x64.tar.gz",
+        "download_url": "https://github.com/Sonarr/Sonarr/releases/download/v5.0.0.3250/Sonarr.develop.5.0.0.3250.linux-musl-x64.tar.gz",
+        "digest": "sha256:8a05ceba5f4f3d095de772f177dc26630cf5231ed5f391cdb7c93a51b0c7b414"
+      },
+      "arm64": {
+        "filename": "Sonarr.develop.5.0.0.3250.linux-musl-arm64.tar.gz",
+        "download_url": "https://github.com/Sonarr/Sonarr/releases/download/v5.0.0.3250/Sonarr.develop.5.0.0.3250.linux-musl-arm64.tar.gz",
+        "digest": "sha256:01524eb6dbe4a37a02c18bd03ec4e031a4c89728382ca561c6bc5c7f6996a765"
       }
     }
   },
